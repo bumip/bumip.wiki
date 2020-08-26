@@ -5,4 +5,4 @@
 * custom constants is included.
 * framework constants are defined.
 * bumip.php is called: it defines the library autoloader and defines the locale.
-* Bumip\Core\Controller is instantiated.
+* Bumip\MVC\Controller\MainController is instantiated or the one under the extend directory.
